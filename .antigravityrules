@@ -1,0 +1,7 @@
+# Workspace Rules for Agent Dependency Management
+
+- Any newly introduced third-party Python library/import must be:
+  1. Listed inside the `requirements.txt` file in the root of the project.
+  2. Installed in the virtual environment (`.venv`) using the pip executable: `wsl .venv/bin/pip install <package>` or `wsl python3 -m pip install <package>`.
+- Python code style must strictly follow PEP 8.
+- Use subagents for complex tasks.
